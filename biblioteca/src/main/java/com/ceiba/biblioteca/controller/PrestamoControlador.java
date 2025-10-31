@@ -2,8 +2,8 @@ package com.ceiba.biblioteca.controller;
 
 
 import com.ceiba.biblioteca.dto.PrestamoDto;
-import com.ceiba.biblioteca.excepciones.InvitadoConLibroExcepcion;
-import com.ceiba.biblioteca.excepciones.UsuarioNoExisteExcepcion;
+import com.ceiba.biblioteca.exceptions.InvitadoConLibroExcepcion;
+import com.ceiba.biblioteca.exceptions.UsuarioNoExisteExcepcion;
 import com.ceiba.biblioteca.service.PrestamoServicio;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

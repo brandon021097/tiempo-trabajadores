@@ -2,8 +2,8 @@ package com.ceiba.biblioteca.service.impl;
 
 import com.ceiba.biblioteca.dto.PrestamoDto;
 import com.ceiba.biblioteca.dto.RespuestaDto;
-import com.ceiba.biblioteca.excepciones.InvitadoConLibroExcepcion;
-import com.ceiba.biblioteca.excepciones.UsuarioNoExisteExcepcion;
+import com.ceiba.biblioteca.exceptions.InvitadoConLibroExcepcion;
+import com.ceiba.biblioteca.exceptions.UsuarioNoExisteExcepcion;
 import com.ceiba.biblioteca.model.PrestamoEntidad;
 import com.ceiba.biblioteca.repository.PrestamoRepository;
 import com.ceiba.biblioteca.service.PrestamoServicio;

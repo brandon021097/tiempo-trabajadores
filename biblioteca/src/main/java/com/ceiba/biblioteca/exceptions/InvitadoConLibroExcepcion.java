@@ -1,4 +1,4 @@
-package com.ceiba.biblioteca.excepciones;
+package com.ceiba.biblioteca.exceptions;
 
 public class InvitadoConLibroExcepcion extends RuntimeException {
 
