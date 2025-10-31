@@ -1,7 +1,10 @@
 package com.ceiba.biblioteca.service;
 
 import com.ceiba.biblioteca.dto.PrestamoDto;
+import com.ceiba.biblioteca.dto.RespuestaDto;
 
 public interface PrestamoServicio {
-    PrestamoDto guardarLibro(PrestamoDto prestamoDto);
+    RespuestaDto guardarLibro(PrestamoDto prestamoDto);
+
+    PrestamoDto buscarPorId(Long id);
 }
