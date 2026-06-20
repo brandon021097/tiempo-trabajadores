@@ -1,3 +1,4 @@
+/*
 package com.worktime.exception;
 
 import com.worktime.dto.response.ApiResponse;
@@ -17,10 +18,12 @@ import java.util.Map;
 @Slf4j
 public class GlobalExceptionHandler {
 
-    /**
+    */
+/**
      * ESCENARIO DE ERROR 1: Maneja cuando el trabajador no es encontrado
      * HTTP Status: 404 NOT_FOUND
-     */
+     *//*
+
     @ExceptionHandler(TrabajadorNoEncontradoException.class)
     public ResponseEntity<ApiResponse<?>> handleTrabajadorNoEncontrado(
             TrabajadorNoEncontradoException ex,
@@ -31,16 +34,18 @@ public class GlobalExceptionHandler {
         ApiResponse<?> response = ApiResponse.error(
                 ex.getMessage(),
                 "TRABAJADOR_NO_ENCONTRADO",
-                Map.of("codigo", ex.getCodigo())
+                //Map.of("codigo", ex.getCodigo())
         );
 
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(response);
     }
 
-    /**
+    */
+/**
      * ESCENARIO DE ERROR 2: Maneja cuando ya existe una jornada activa
      * HTTP Status: 409 CONFLICT
-     */
+     *//*
+
     @ExceptionHandler(JornadaActivaDuplicadaException.class)
     public ResponseEntity<ApiResponse<?>> handleJornadaActivaDuplicada(
             JornadaActivaDuplicadaException ex,
@@ -51,16 +56,18 @@ public class GlobalExceptionHandler {
         ApiResponse<?> response = ApiResponse.error(
                 ex.getMessage(),
                 "JORNADA_ACTIVA_DUPLICADA",
-                Map.of("trabajadorId", ex.getTrabajadorId())
+                /Map.of("trabajadorId", ex.getTrabajadorId())
         );
 
         return ResponseEntity.status(HttpStatus.CONFLICT).body(response);
     }
 
-    /**
+    */
+/**
      * ESCENARIO DE ERROR 3: Maneja cuando la jornada no es encontrada o no está activa
      * HTTP Status: 400 BAD_REQUEST
-     */
+     *//*
+
     @ExceptionHandler(JornadaNoEncontradaException.class)
     public ResponseEntity<ApiResponse<?>> handleJornadaNoEncontrada(
             JornadaNoEncontradaException ex,
@@ -77,9 +84,11 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
     }
 
-    /**
+    */
+/**
      * Maneja errores de validación de argumentos
-     */
+     *//*
+
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<ApiResponse<?>> handleValidationExceptions(
             MethodArgumentNotValidException ex,
@@ -103,9 +112,11 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
     }
 
-    /**
+    */
+/**
      * Maneja errores de argumento ilegal (como código duplicado)
-     */
+     *//*
+
     @ExceptionHandler(IllegalArgumentException.class)
     public ResponseEntity<ApiResponse<?>> handleIllegalArgumentException(
             IllegalArgumentException ex,
@@ -122,9 +133,11 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
     }
 
-    /**
+    */
+/**
      * Maneja excepciones genéricas no capturadas
-     */
+     *//*
+
     @ExceptionHandler(Exception.class)
     public ResponseEntity<ApiResponse<?>> handleGlobalException(
             Exception ex,
@@ -142,3 +155,4 @@ public class GlobalExceptionHandler {
     }
 }
 
+*/
